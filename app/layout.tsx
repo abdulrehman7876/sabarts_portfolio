@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   other: {
     "p:domain_verify": "324ca218413d56f55b07621d673f1837",
+    "google-site-verification": "MEYO_ZITo1xvLig0RteVqIZTMFydwyVMc4n_fpJx4rM",
   },
   keywords: [
     "kids activity book designer",
